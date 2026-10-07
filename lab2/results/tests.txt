@@ -1,0 +1,4 @@
+python3 test.py
+lab2: 5 normal cases, 7 invalid UTF-8 forms and 7 failure scenarios passed
+python3 tests/test_close_failure.py
+lab2: four close failure scenarios passed

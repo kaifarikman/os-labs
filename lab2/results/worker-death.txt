@@ -1,0 +1,10 @@
+$ ./lab2   # ввод "hello world", затем kill -9 42 (worker upper) без закрытия ввода
+--- stdout
+HELLO_WORLD
+--- stderr
+parent: pid=41
+worker upper: pid=42
+worker spaces: pid=43
+pipeline closed its output before the input ended
+worker upper (pid=42) killed by signal 9 (Killed)
+--- exit status: 1
