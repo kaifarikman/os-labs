@@ -1,0 +1,34 @@
+610   clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffff806bd270, parent_tid=0xffff806bd270, exit_signal=0, stack=0xffff7feae000, stack_size=0x80ea60, tls=0xffff806bd8e0} => {parent_tid=[612]}, 88) = 612
+610   clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffff7fead270, parent_tid=0xffff7fead270, exit_signal=0, stack=0xffff7f69e000, stack_size=0x80ea60, tls=0xffff7fead8e0} => {parent_tid=[613]}, 88) = 613
+610   clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffff7f69d270, parent_tid=0xffff7f69d270, exit_signal=0, stack=0xffff7ee8e000, stack_size=0x80ea60, tls=0xffff7f69d8e0} => {parent_tid=[614]}, 88) = 614
+610   clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffff7ee8d270, parent_tid=0xffff7ee8d270, exit_signal=0, stack=0xffff7e67e000, stack_size=0x80ea60, tls=0xffff7ee8d8e0} => {parent_tid=[615]}, 88) = 615
+610   futex(0xffff806bd270, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 612, NULL, FUTEX_BITSET_MATCH_ANY) = 0
+612   +++ exited with 0 +++
+610   futex(0xffff7fead270, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 613, NULL, FUTEX_BITSET_MATCH_ANY) = 0
+613   +++ exited with 0 +++
+610   futex(0xffff7f69d270, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 614, NULL, FUTEX_BITSET_MATCH_ANY) = 0
+614   +++ exited with 0 +++
+610   futex(0xffff7ee8d270, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 615, NULL, FUTEX_BITSET_MATCH_ANY) = 0
+615   +++ exited with 0 +++
+610   clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffff7ee8d270, parent_tid=0xffff7ee8d270, exit_signal=0, stack=0xffff7e67e000, stack_size=0x80ea60, tls=0xffff7ee8d8e0} => {parent_tid=[617]}, 88) = 617
+610   clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffff7f69d270, parent_tid=0xffff7f69d270, exit_signal=0, stack=0xffff7ee8e000, stack_size=0x80ea60, tls=0xffff7f69d8e0} => {parent_tid=[618]}, 88) = 618
+610   clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffff7fead270, parent_tid=0xffff7fead270, exit_signal=0, stack=0xffff7f69e000, stack_size=0x80ea60, tls=0xffff7fead8e0} => {parent_tid=[619]}, 88) = 619
+610   clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffff806bd270, parent_tid=0xffff806bd270, exit_signal=0, stack=0xffff7feae000, stack_size=0x80ea60, tls=0xffff806bd8e0} => {parent_tid=[620]}, 88) = 620
+610   futex(0xffff7ee8d270, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 617, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+618   +++ exited with 0 +++
+620   +++ exited with 0 +++
+610   <... futex resumed>)              = 0
+617   +++ exited with 0 +++
+610   futex(0xffff7fead270, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 619, NULL, FUTEX_BITSET_MATCH_ANY) = 0
+619   +++ exited with 0 +++
+610   clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffff806bd270, parent_tid=0xffff806bd270, exit_signal=0, stack=0xffff7feae000, stack_size=0x80ea60, tls=0xffff806bd8e0} => {parent_tid=[621]}, 88) = 621
+610   clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffff7fead270, parent_tid=0xffff7fead270, exit_signal=0, stack=0xffff7f69e000, stack_size=0x80ea60, tls=0xffff7fead8e0} => {parent_tid=[622]}, 88) = 622
+610   clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffff7f69d270, parent_tid=0xffff7f69d270, exit_signal=0, stack=0xffff7ee8e000, stack_size=0x80ea60, tls=0xffff7f69d8e0} => {parent_tid=[623]}, 88) = 623
+610   clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xffff7ee8d270, parent_tid=0xffff7ee8d270, exit_signal=0, stack=0xffff7e67e000, stack_size=0x80ea60, tls=0xffff7ee8d8e0} => {parent_tid=[624]}, 88) = 624
+610   futex(0xffff806bd270, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 621, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+623   +++ exited with 0 +++
+622   +++ exited with 0 +++
+624   +++ exited with 0 +++
+610   <... futex resumed>)              = 0
+621   +++ exited with 0 +++
+610   +++ exited with 0 +++

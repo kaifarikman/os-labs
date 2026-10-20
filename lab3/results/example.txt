@@ -1,0 +1,22 @@
+$ ./lab3 -t 2 -w 3 -k 2 < input.txt
+--- input.txt
+3 4
+9 1 5 3
+2 8 7 4
+6 0 1 5
+--- stdout
+6 5 4 4
+6 5 4 4
+6 4 4 4
+--- stderr
+thread 0: pid=49 tid=50 rows=[0,2)
+thread 1: pid=49 tid=51 rows=[2,3)
+thread 0: pid=49 tid=52 rows=[0,2)
+thread 1: pid=49 tid=53 rows=[2,3)
+elapsed_seconds=0.000165
+$ printf "1 1\n4 extra\n" | ./lab3 -t 1 -w 1 -k 1
+unexpected data after matrix
+--- exit status: 1
+$ printf "1 1\n7\n" | ./lab3 -t 1 -w 999999 -k 1
+matrix or window too large for physical memory (16748142592 bytes)
+--- exit status: 1

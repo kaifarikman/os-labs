@@ -1,0 +1,6 @@
+allocation: Cannot allocate memory
+allocation: Cannot allocate memory
+allocation: Cannot allocate memory
+allocation: Cannot allocate memory
+allocation: Cannot allocate memory
+five allocation failures: resources released, input preserved

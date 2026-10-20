@@ -1,0 +1,6 @@
+  PID   TID STAT COMMAND
+  610   610 Sl   lab3
+  610   612 Rl   lab3
+  610   613 Rl   lab3
+  610   614 Rl   lab3
+  610   615 Rl   lab3

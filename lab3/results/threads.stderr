@@ -1,0 +1,13 @@
+thread 0: pid=610 tid=612 rows=[0,128)
+thread 1: pid=610 tid=613 rows=[128,256)
+thread 2: pid=610 tid=614 rows=[256,384)
+thread 3: pid=610 tid=615 rows=[384,512)
+thread 0: pid=610 tid=617 rows=[0,128)
+thread 1: pid=610 tid=618 rows=[128,256)
+thread 2: pid=610 tid=619 rows=[256,384)
+thread 3: pid=610 tid=620 rows=[384,512)
+thread 0: pid=610 tid=621 rows=[0,128)
+thread 1: pid=610 tid=622 rows=[128,256)
+thread 2: pid=610 tid=623 rows=[256,384)
+thread 3: pid=610 tid=624 rows=[384,512)
+elapsed_seconds=0.102291
