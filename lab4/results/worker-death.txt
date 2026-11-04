@@ -1,0 +1,10 @@
+$ ./lab4   # ввод "hello world", затем kill -9 46 (worker upper) без закрытия ввода
+--- stdout
+HELLO_WORLD
+--- stderr
+parent: pid=45
+worker upper: pid=46
+worker spaces: pid=47
+worker terminated while waiting for input
+worker upper (pid=46) killed by signal 9 (Killed)
+--- exit status: 1

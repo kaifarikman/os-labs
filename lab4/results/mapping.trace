@@ -1,0 +1,542 @@
+725   execve("./lab4", ["./lab4"], 0xffffead77f88 /* 9 vars */) = 0
+725   brk(NULL)                         = 0xaaaad9565000
+725   mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffffb4b08000
+725   faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+725   openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+725   fstat(3, {st_mode=S_IFREG|0644, st_size=7435, ...}) = 0
+725   mmap(NULL, 7435, PROT_READ, MAP_PRIVATE, 3, 0) = 0xffffb4b06000
+725   close(3)                          = 0
+725   openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+725   read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360\206\2\0\0\0\0\0"..., 832) = 832
+725   fstat(3, {st_mode=S_IFREG|0755, st_size=1722920, ...}) = 0
+725   mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xffffb4902000
+725   mmap(0xffffb4910000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xffffb4910000
+725   munmap(0xffffb4902000, 57344)     = 0
+725   munmap(0xffffb4ace000, 8080)      = 0
+725   mprotect(0xffffb4aaa000, 77824, PROT_NONE) = 0
+725   mmap(0xffffb4abd000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x19d000) = 0xffffb4abd000
+725   mmap(0xffffb4ac2000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffffb4ac2000
+725   close(3)                          = 0
+725   set_tid_address(0xffffb4b08fb0)   = 725
+725   set_robust_list(0xffffb4b08fc0, 24) = 0
+725   rseq(0xffffb4b09600, 0x20, 0, 0xd428bc00) = 0
+725   mprotect(0xffffb4abd000, 12288, PROT_READ) = 0
+725   mprotect(0xaaaab4c6f000, 4096, PROT_READ) = 0
+725   mprotect(0xffffb4b0e000, 8192, PROT_READ) = 0
+725   prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+725   munmap(0xffffb4b06000, 7435)      = 0
+725   fcntl(0, F_GETFL)                 = 0 (flags O_RDONLY)
+725   fcntl(1, F_GETFL)                 = 0x20001 (flags O_WRONLY|O_LARGEFILE)
+725   fcntl(2, F_GETFL)                 = 0x20001 (flags O_WRONLY|O_LARGEFILE)
+725   rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_INTERRUPT|SA_NODEFER|SA_RESETHAND|0xffffffff00000000}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+725   openat(AT_FDCWD, "/tmp/os-lab4-cQYX0Y", O_RDWR|O_CREAT|O_EXCL, 0600) = 3
+725   fallocate(3, 0, 0, 16496)         = 0
+725   mmap(NULL, 16496, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0xffffb4b03000
+725   unlinkat(AT_FDCWD, "/tmp/os-lab4-cQYX0Y", 0) = 0
+725   getpid()                          = 725
+725   write(2, "parent: pid=725\n", 16) = 16
+725   getpid()                          = 725
+725   clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0xffffb4b08fb0) = 726
+726   set_robust_list(0xffffb4b08fc0, 24 <unfinished ...>
+725   getpid( <unfinished ...>
+726   <... set_robust_list resumed>)    = 0
+725   <... getpid resumed>)             = 725
+726   prctl(PR_SET_PDEATHSIG, SIGKILL <unfinished ...>
+725   clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+726   <... prctl resumed>)              = 0
+726   getppid( <unfinished ...>
+725   <... clone resumed>, child_tidptr=0xffffb4b08fb0) = 727
+726   <... getppid resumed>)            = 725
+727   set_robust_list(0xffffb4b08fc0, 24 <unfinished ...>
+725   ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=100000000}, NULL, 0 <unfinished ...>
+727   <... set_robust_list resumed>)    = 0
+726   execve("./worker", ["worker", "upper", "3"], 0xfffff2d49e98 /* 9 vars */ <unfinished ...>
+725   <... ppoll resumed>)              = 1 ([{fd=0, revents=POLLIN|POLLHUP}], left {tv_sec=0, tv_nsec=99998917})
+725   read(0,  <unfinished ...>
+727   prctl(PR_SET_PDEATHSIG, SIGKILL <unfinished ...>
+725   <... read resumed>"hello world\n", 1024) = 12
+727   <... prctl resumed>)              = 0
+725   futex(0xffffb4b03040, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, {tv_sec=1795371022, tv_nsec=859513005}, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+727   getppid( <unfinished ...>
+726   <... execve resumed>)             = 0
+727   <... getppid resumed>)            = 725
+726   brk(NULL <unfinished ...>
+727   execve("./worker", ["worker", "spaces", "3"], 0xfffff2d49e98 /* 9 vars */ <unfinished ...>
+726   <... brk resumed>)                = 0xaaaaddbe6000
+726   mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff9d099000
+727   <... execve resumed>)             = 0
+726   faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK <unfinished ...>
+727   brk(NULL <unfinished ...>
+726   <... faccessat resumed>)          = -1 ENOENT (No such file or directory)
+727   <... brk resumed>)                = 0xaaaae100f000
+726   openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+726   <... openat resumed>)             = 4
+727   <... mmap resumed>)               = 0xffff85de5000
+726   fstat(4,  <unfinished ...>
+727   faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK <unfinished ...>
+726   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=7435, ...}) = 0
+727   <... faccessat resumed>)          = -1 ENOENT (No such file or directory)
+726   mmap(NULL, 7435, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+727   openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   <... mmap resumed>)               = 0xffff9d097000
+727   <... openat resumed>)             = 4
+726   close(4 <unfinished ...>
+727   fstat(4,  <unfinished ...>
+726   <... close resumed>)              = 0
+727   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=7435, ...}) = 0
+726   openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   mmap(NULL, 7435, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+726   <... openat resumed>)             = 4
+727   <... mmap resumed>)               = 0xffff85de3000
+726   read(4,  <unfinished ...>
+727   close(4 <unfinished ...>
+726   <... read resumed>"\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360\206\2\0\0\0\0\0"..., 832) = 832
+727   <... close resumed>)              = 0
+726   fstat(4,  <unfinished ...>
+727   openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   <... fstat resumed>{st_mode=S_IFREG|0755, st_size=1722920, ...}) = 0
+727   <... openat resumed>)             = 4
+726   mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+727   read(4,  <unfinished ...>
+726   <... mmap resumed>)               = 0xffff9ce93000
+727   <... read resumed>"\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360\206\2\0\0\0\0\0"..., 832) = 832
+726   mmap(0xffff9cea0000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 4, 0 <unfinished ...>
+727   fstat(4, {st_mode=S_IFREG|0755, st_size=1722920, ...}) = 0
+726   <... mmap resumed>)               = 0xffff9cea0000
+727   mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0 <unfinished ...>
+726   munmap(0xffff9ce93000, 53248 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85bdf000
+726   <... munmap resumed>)             = 0
+727   mmap(0xffff85be0000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 4, 0 <unfinished ...>
+726   munmap(0xffff9d05e000, 12176 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85be0000
+726   <... munmap resumed>)             = 0
+727   munmap(0xffff85bdf000, 4096 <unfinished ...>
+726   mprotect(0xffff9d03a000, 77824, PROT_NONE <unfinished ...>
+727   <... munmap resumed>)             = 0
+726   <... mprotect resumed>)           = 0
+727   munmap(0xffff85d9e000, 61328 <unfinished ...>
+726   mmap(0xffff9d04d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 4, 0x19d000 <unfinished ...>
+727   <... munmap resumed>)             = 0
+726   <... mmap resumed>)               = 0xffff9d04d000
+727   mprotect(0xffff85d7a000, 77824, PROT_NONE <unfinished ...>
+726   mmap(0xffff9d052000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+727   <... mprotect resumed>)           = 0
+726   <... mmap resumed>)               = 0xffff9d052000
+727   mmap(0xffff85d8d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 4, 0x19d000 <unfinished ...>
+726   close(4 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85d8d000
+726   <... close resumed>)              = 0
+727   mmap(0xffff85d92000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+726   set_tid_address(0xffff9d099fb0 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85d92000
+727   close(4 <unfinished ...>
+726   <... set_tid_address resumed>)    = 726
+727   <... close resumed>)              = 0
+726   set_robust_list(0xffff9d099fc0, 24 <unfinished ...>
+727   set_tid_address(0xffff85de5fb0 <unfinished ...>
+726   <... set_robust_list resumed>)    = 0
+727   <... set_tid_address resumed>)    = 727
+726   rseq(0xffff9d09a600, 0x20, 0, 0xd428bc00 <unfinished ...>
+727   set_robust_list(0xffff85de5fc0, 24 <unfinished ...>
+726   <... rseq resumed>)               = 0
+727   <... set_robust_list resumed>)    = 0
+727   rseq(0xffff85de6600, 0x20, 0, 0xd428bc00 <unfinished ...>
+726   mprotect(0xffff9d04d000, 12288, PROT_READ <unfinished ...>
+727   <... rseq resumed>)               = 0
+726   <... mprotect resumed>)           = 0
+727   mprotect(0xffff85d8d000, 12288, PROT_READ <unfinished ...>
+726   mprotect(0xaaaab341f000, 4096, PROT_READ <unfinished ...>
+727   <... mprotect resumed>)           = 0
+726   <... mprotect resumed>)           = 0
+727   mprotect(0xaaaac796f000, 4096, PROT_READ <unfinished ...>
+726   mprotect(0xffff9d09f000, 8192, PROT_READ <unfinished ...>
+727   <... mprotect resumed>)           = 0
+726   <... mprotect resumed>)           = 0
+727   mprotect(0xffff85deb000, 8192, PROT_READ <unfinished ...>
+726   prlimit64(0, RLIMIT_STACK, NULL,  <unfinished ...>
+727   <... mprotect resumed>)           = 0
+726   <... prlimit64 resumed>{rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+727   prlimit64(0, RLIMIT_STACK, NULL,  <unfinished ...>
+726   munmap(0xffff9d097000, 7435 <unfinished ...>
+727   <... prlimit64 resumed>{rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+726   <... munmap resumed>)             = 0
+727   munmap(0xffff85de3000, 7435 <unfinished ...>
+726   getrandom( <unfinished ...>
+727   <... munmap resumed>)             = 0
+726   <... getrandom resumed>"\x06\x75\xa7\xab\x45\x66\xaa\x04", 8, GRND_NONBLOCK) = 8
+727   getrandom( <unfinished ...>
+726   brk(NULL <unfinished ...>
+727   <... getrandom resumed>"\x8c\x27\xb2\x01\xad\xf7\x6d\x1d", 8, GRND_NONBLOCK) = 8
+726   <... brk resumed>)                = 0xaaaaddbe6000
+727   brk(NULL <unfinished ...>
+726   brk(0xaaaaddc07000 <unfinished ...>
+727   <... brk resumed>)                = 0xaaaae100f000
+726   <... brk resumed>)                = 0xaaaaddc07000
+727   brk(0xaaaae1030000 <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... brk resumed>)                = 0xaaaae1030000
+727   openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   <... openat resumed>)             = 4
+727   <... openat resumed>)             = 4
+726   fstat(4,  <unfinished ...>
+727   fstat(4,  <unfinished ...>
+726   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=3060384, ...}) = 0
+727   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=3060384, ...}) = 0
+726   mmap(NULL, 3060384, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+727   mmap(NULL, 3060384, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+726   <... mmap resumed>)               = 0xffff9cbb4000
+727   <... mmap resumed>)               = 0xffff858f4000
+726   close(4 <unfinished ...>
+727   close(4 <unfinished ...>
+726   <... close resumed>)              = 0
+727   <... close resumed>)              = 0
+726   openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   <... openat resumed>)             = 4
+727   <... openat resumed>)             = 4
+726   fstat(4,  <unfinished ...>
+727   fstat(4,  <unfinished ...>
+726   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=2996, ...}) = 0
+727   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=2996, ...}) = 0
+726   read(4,  <unfinished ...>
+727   read(4,  <unfinished ...>
+726   <... read resumed>"# Locale name alias data base.\n#"..., 4096) = 2996
+727   <... read resumed>"# Locale name alias data base.\n#"..., 4096) = 2996
+726   read(4,  <unfinished ...>
+727   read(4,  <unfinished ...>
+726   <... read resumed>"", 4096)       = 0
+727   <... read resumed>"", 4096)       = 0
+726   close(4 <unfinished ...>
+727   close(4 <unfinished ...>
+726   <... close resumed>)              = 0
+727   <... close resumed>)              = 0
+726   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+727   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+726   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 4
+726   <... openat resumed>)             = 4
+727   fstat(4,  <unfinished ...>
+726   fstat(4,  <unfinished ...>
+727   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=258, ...}) = 0
+726   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=258, ...}) = 0
+727   mmap(NULL, 258, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+726   mmap(NULL, 258, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85de4000
+726   <... mmap resumed>)               = 0xffff9d098000
+727   close(4 <unfinished ...>
+726   close(4 <unfinished ...>
+727   <... close resumed>)              = 0
+726   <... close resumed>)              = 0
+727   openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = 4
+726   <... openat resumed>)             = 4
+727   fstat(4,  <unfinished ...>
+726   fstat(4,  <unfinished ...>
+727   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=27028, ...}) = 0
+726   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=27028, ...}) = 0
+727   mmap(NULL, 27028, PROT_READ, MAP_SHARED, 4, 0 <unfinished ...>
+726   mmap(NULL, 27028, PROT_READ, MAP_SHARED, 4, 0 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85ddd000
+726   <... mmap resumed>)               = 0xffff9d091000
+727   close(4 <unfinished ...>
+726   close(4 <unfinished ...>
+727   <... close resumed>)              = 0
+726   <... close resumed>)              = 0
+727   futex(0xffff85d9166c, FUTEX_WAKE_PRIVATE, 2147483647 <unfinished ...>
+726   futex(0xffff9d05166c, FUTEX_WAKE_PRIVATE, 2147483647 <unfinished ...>
+727   <... futex resumed>)              = 0
+726   <... futex resumed>)              = 0
+727   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+726   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+727   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = 4
+726   <... openat resumed>)             = 4
+727   fstat(4,  <unfinished ...>
+726   fstat(4,  <unfinished ...>
+727   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=23, ...}) = 0
+726   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=23, ...}) = 0
+727   mmap(NULL, 23, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+726   mmap(NULL, 23, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85ddc000
+726   <... mmap resumed>)               = 0xffff9d090000
+727   close(4 <unfinished ...>
+726   close(4 <unfinished ...>
+727   <... close resumed>)              = 0
+726   <... close resumed>)              = 0
+727   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+726   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+727   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = 4
+726   <... openat resumed>)             = 4
+727   fstat(4,  <unfinished ...>
+726   fstat(4,  <unfinished ...>
+727   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=47, ...}) = 0
+726   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=47, ...}) = 0
+727   mmap(NULL, 47, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+726   mmap(NULL, 47, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85ddb000
+726   <... mmap resumed>)               = 0xffff9d08f000
+727   close(4 <unfinished ...>
+726   close(4 <unfinished ...>
+727   <... close resumed>)              = 0
+726   <... close resumed>)              = 0
+727   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+726   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+727   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = 4
+726   <... openat resumed>)             = 4
+727   fstat(4,  <unfinished ...>
+726   fstat(4,  <unfinished ...>
+727   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=127, ...}) = 0
+726   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=127, ...}) = 0
+727   mmap(NULL, 127, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+726   mmap(NULL, 127, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85dda000
+726   <... mmap resumed>)               = 0xffff9d08e000
+727   close(4 <unfinished ...>
+726   close(4 <unfinished ...>
+727   <... close resumed>)              = 0
+726   <... close resumed>)              = 0
+727   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+726   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+727   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_NAME", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_NAME", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = 4
+726   <... openat resumed>)             = 4
+727   fstat(4,  <unfinished ...>
+726   fstat(4,  <unfinished ...>
+727   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=62, ...}) = 0
+726   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=62, ...}) = 0
+727   mmap(NULL, 62, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+726   mmap(NULL, 62, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85dd9000
+726   <... mmap resumed>)               = 0xffff9d08d000
+727   close(4 <unfinished ...>
+726   close(4 <unfinished ...>
+727   <... close resumed>)              = 0
+726   <... close resumed>)              = 0
+727   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+726   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+727   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = 4
+726   <... openat resumed>)             = 4
+727   fstat(4,  <unfinished ...>
+726   fstat(4,  <unfinished ...>
+727   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=34, ...}) = 0
+726   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=34, ...}) = 0
+727   mmap(NULL, 34, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+726   mmap(NULL, 34, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85dd8000
+726   <... mmap resumed>)               = 0xffff9d08c000
+727   close(4 <unfinished ...>
+726   close(4 <unfinished ...>
+727   <... close resumed>)              = 0
+726   <... close resumed>)              = 0
+727   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+726   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+727   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = 4
+726   <... openat resumed>)             = 4
+727   fstat(4,  <unfinished ...>
+726   fstat(4,  <unfinished ...>
+727   <... fstat resumed>{st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+726   <... fstat resumed>{st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+727   close(4 <unfinished ...>
+726   close(4 <unfinished ...>
+727   <... close resumed>)              = 0
+726   <... close resumed>)              = 0
+727   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = 4
+726   <... openat resumed>)             = 4
+727   fstat(4,  <unfinished ...>
+726   fstat(4,  <unfinished ...>
+727   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=48, ...}) = 0
+726   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=48, ...}) = 0
+727   mmap(NULL, 48, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+726   mmap(NULL, 48, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85dd7000
+726   <... mmap resumed>)               = 0xffff9d08b000
+727   close(4 <unfinished ...>
+726   close(4 <unfinished ...>
+727   <... close resumed>)              = 0
+726   <... close resumed>)              = 0
+727   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+726   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+727   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = 4
+726   <... openat resumed>)             = 4
+727   fstat(4,  <unfinished ...>
+726   fstat(4,  <unfinished ...>
+727   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=270, ...}) = 0
+726   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=270, ...}) = 0
+727   mmap(NULL, 270, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+726   mmap(NULL, 270, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85dd6000
+726   <... mmap resumed>)               = 0xffff9d08a000
+727   close(4 <unfinished ...>
+726   close(4 <unfinished ...>
+727   <... close resumed>)              = 0
+726   <... close resumed>)              = 0
+727   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+726   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+727   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = 4
+726   <... openat resumed>)             = 4
+727   fstat(4,  <unfinished ...>
+726   fstat(4,  <unfinished ...>
+727   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=1406, ...}) = 0
+726   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=1406, ...}) = 0
+727   mmap(NULL, 1406, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+726   mmap(NULL, 1406, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85dd5000
+726   <... mmap resumed>)               = 0xffff9d089000
+727   close(4 <unfinished ...>
+726   close(4 <unfinished ...>
+727   <... close resumed>)              = 0
+726   <... close resumed>)              = 0
+727   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+726   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+727   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_TIME", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_TIME", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = 4
+726   <... openat resumed>)             = 4
+727   fstat(4,  <unfinished ...>
+726   fstat(4,  <unfinished ...>
+727   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=3360, ...}) = 0
+726   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=3360, ...}) = 0
+727   mmap(NULL, 3360, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+726   mmap(NULL, 3360, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85dd4000
+726   <... mmap resumed>)               = 0xffff9d088000
+727   close(4 <unfinished ...>
+726   close(4 <unfinished ...>
+727   <... close resumed>)              = 0
+726   <... close resumed>)              = 0
+727   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+726   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+727   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = 4
+726   <... openat resumed>)             = 4
+727   fstat(4,  <unfinished ...>
+726   fstat(4,  <unfinished ...>
+727   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=50, ...}) = 0
+726   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=50, ...}) = 0
+727   mmap(NULL, 50, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+726   mmap(NULL, 50, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85dac000
+726   <... mmap resumed>)               = 0xffff9d060000
+727   close(4 <unfinished ...>
+726   close(4 <unfinished ...>
+727   <... close resumed>)              = 0
+726   <... close resumed>)              = 0
+727   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+726   <... openat resumed>)             = -1 ENOENT (No such file or directory)
+727   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC <unfinished ...>
+726   openat(AT_FDCWD, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC <unfinished ...>
+727   <... openat resumed>)             = 4
+726   <... openat resumed>)             = 4
+727   fstat(4,  <unfinished ...>
+726   fstat(4,  <unfinished ...>
+727   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=360460, ...}) = 0
+726   <... fstat resumed>{st_mode=S_IFREG|0644, st_size=360460, ...}) = 0
+727   mmap(NULL, 360460, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+726   mmap(NULL, 360460, PROT_READ, MAP_PRIVATE, 4, 0 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff8589b000
+726   <... mmap resumed>)               = 0xffff9cb5b000
+727   close(4 <unfinished ...>
+726   close(4 <unfinished ...>
+727   <... close resumed>)              = 0
+726   <... close resumed>)              = 0
+727   mmap(NULL, 16496, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0 <unfinished ...>
+726   mmap(NULL, 16496, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0 <unfinished ...>
+727   <... mmap resumed>)               = 0xffff85da7000
+726   <... mmap resumed>)               = 0xffff9cb56000
+727   close(3 <unfinished ...>
+726   close(3 <unfinished ...>
+727   <... close resumed>)              = 0
+726   <... close resumed>)              = 0
+727   getpid( <unfinished ...>
+726   getpid( <unfinished ...>
+727   <... getpid resumed>)             = 727
+726   <... getpid resumed>)             = 726
+727   write(2, "worker spaces: pid=727\n", 23 <unfinished ...>
+726   write(2, "worker upper: pid=726\n", 22 <unfinished ...>
+727   <... write resumed>)              = 23
+726   <... write resumed>)              = 22
+727   futex(0xffff85da7020, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+726   futex(0xffff9cb56020, FUTEX_WAKE, 1 <unfinished ...>
+727   <... futex resumed>)              = -1 EAGAIN (Resource temporarily unavailable)
+726   <... futex resumed>)              = 0
+727   futex(0xffff85da7040, FUTEX_WAKE, 1 <unfinished ...>
+726   futex(0xffff9cb56000, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+725   <... futex resumed>)              = 0
+727   <... futex resumed>)              = 1
+725   write(1, "HELLO_WORLD\n", 12 <unfinished ...>
+727   futex(0xffff85da7020, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+725   <... write resumed>)              = 12
+725   ppoll([{fd=0, events=POLLIN}], 1, {tv_sec=0, tv_nsec=100000000}, NULL, 0) = 1 ([{fd=0, revents=POLLHUP}], left {tv_sec=0, tv_nsec=99999500})
+725   read(0, "", 1024)                 = 0
+725   futex(0xffffb4b03000, FUTEX_WAKE, 1) = 1
+726   <... futex resumed>)              = 0
+725   futex(0xffffb4b03040, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 0, {tv_sec=1795371022, tv_nsec=863984880}, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+726   futex(0xffff9cb56020, FUTEX_WAKE, 1 <unfinished ...>
+727   <... futex resumed>)              = 0
+726   <... futex resumed>)              = 1
+727   futex(0xffff85da7040, FUTEX_WAKE, 1 <unfinished ...>
+726   munmap(0xffff9cb56000, 16496 <unfinished ...>
+725   <... futex resumed>)              = 0
+727   <... futex resumed>)              = 1
+726   <... munmap resumed>)             = 0
+725   wait4(726,  <unfinished ...>
+727   munmap(0xffff85da7000, 16496 <unfinished ...>
+726   exit_group(0 <unfinished ...>
+727   <... munmap resumed>)             = 0
+726   <... exit_group resumed>)         = ?
+727   exit_group(0)                     = ?
+726   +++ exited with 0 +++
+725   <... wait4 resumed>[{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 726
+725   --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=726, si_uid=0, si_status=0, si_utime=0, si_stime=0} ---
+725   wait4(727,  <unfinished ...>
+727   +++ exited with 0 +++
+725   <... wait4 resumed>[{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 727
+725   --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=727, si_uid=0, si_status=0, si_utime=0, si_stime=0} ---
+725   munmap(0xffffb4b03000, 16496)     = 0
+725   close(3)                          = 0
+725   exit_group(0)                     = ?
+725   +++ exited with 0 +++

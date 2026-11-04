@@ -1,0 +1,2 @@
+python3 test.py
+lab4: 7 comparisons, 9 encoding errors, missing worker, closed output, 3 closed descriptors, delayed EOF, 2 worker failures, 2 idle worker deaths, parent death and ignored SIGTERM passed

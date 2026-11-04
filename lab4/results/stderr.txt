@@ -1,0 +1,3 @@
+parent: pid=725
+worker spaces: pid=727
+worker upper: pid=726
