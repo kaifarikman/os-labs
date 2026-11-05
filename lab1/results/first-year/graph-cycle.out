@@ -1,0 +1,6 @@
+Graph: 3 vertices, 3 edges
+Edges:
+  1 -> 2
+  2 -> 3
+  3 -> 1
+Graph has a cycle — topological sort is not possible.
