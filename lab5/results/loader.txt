@@ -1,0 +1,48 @@
+        13:	find library=libimpl1.so [0]; searching
+        13:	 search path=/work		(RUNPATH from file ./program1)
+        13:	  trying file=/work/libimpl1.so
+        13:	
+        13:	find library=libc.so.6 [0]; searching
+        13:	 search path=/work		(RUNPATH from file ./program1)
+        13:	  trying file=/work/libc.so.6
+        13:	 search cache=/etc/ld.so.cache
+        13:	  trying file=/lib/aarch64-linux-gnu/libc.so.6
+        13:	
+        13:	find library=libm.so.6 [0]; searching
+        13:	 search cache=/etc/ld.so.cache
+        13:	  trying file=/lib/aarch64-linux-gnu/libm.so.6
+        13:	
+        13:	
+        13:	calling init: /lib/ld-linux-aarch64.so.1
+        13:	
+        13:	
+        13:	calling init: /lib/aarch64-linux-gnu/libc.so.6
+        13:	
+        13:	
+        13:	calling init: /lib/aarch64-linux-gnu/libm.so.6
+        13:	
+        13:	
+        13:	calling init: /work/libimpl1.so
+        13:	
+        13:	
+        13:	initialize program: ./program1
+        13:	
+        13:	
+        13:	transferring control: ./program1
+        13:	
+implementation 1 (linked)
+        13:	
+        13:	calling fini:  [0]
+        13:	
+        13:	
+        13:	calling fini: /work/libimpl1.so [0]
+        13:	
+        13:	
+        13:	calling fini: /lib/aarch64-linux-gnu/libm.so.6 [0]
+        13:	
+        13:	
+        13:	calling fini: /lib/aarch64-linux-gnu/libc.so.6 [0]
+        13:	
+        13:	
+        13:	calling fini: /lib/ld-linux-aarch64.so.1 [0]
+        13:	

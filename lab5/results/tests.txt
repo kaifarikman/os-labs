@@ -1,0 +1,11 @@
+rm -f program1 program2 libimpl1.so libimpl2.so
+cc -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror -fanalyzer -fPIC -shared src/impl1.c -Wl,-soname,libimpl1.so  -lm -o libimpl1.so
+cc -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror -fanalyzer -fPIC -shared src/impl2.c -Wl,-soname,libimpl2.so  -lm -o libimpl2.so
+cc -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror -fanalyzer src/program1.c src/cli.c -L. -limpl1 -Wl,-rpath,'$ORIGIN'  -o program1
+cc -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror -fanalyzer src/program2.c src/cli.c  -ldl -o program2
+python3 tests/test_lab5.py
+PASS: 152 process scenarios; numerical, switching, input, I/O, loader and ELF checks
+PASS: 152 process scenarios; numerical, switching, input, I/O, loader and ELF checks
+python3 tests/test_lab5.py
+PASS: 152 process scenarios; numerical, switching, input, I/O, loader and ELF checks
+PASS: 152 process scenarios; numerical, switching, input, I/O, loader and ELF checks
