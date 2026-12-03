@@ -1,0 +1,60 @@
+> create 10 -1
+Ok: 25
+> create 15 10
+Ok: 28
+> create 20 10
+Ok: 31
+> create 30 -1
+Ok: 34
+> create 10
+Error: Already exists
+> create 40 77
+Error: Parent not found
+> ping 77
+Error: Not found
+> ping 15
+Ok: 1
+> remove 20
+Ok
+> ping 15
+Ok: 1
+> create 20 10
+Ok: 37
+> exec 15
+aaaaa
+aaa
+Ok:15: 0;1;2
+> exec 15
+abracadabra
+mmm
+Ok:15: -1
+> exec 15
+abracadabra
+abra
+> exec 30
+abc
+b
+Ok:30: 1
+Ok:15: 0;7
+  PID  PPID STAT COMMAND
+   25    22 Sl   worker
+   28    22 Sl   worker
+   34    22 Sl   worker
+   37    22 Sl   worker
+
+kill -9 37
+> ping 20
+Ok: 0
+> ping 15
+Ok: 0
+> create 44 20
+Error: Parent is unavailable
+> exec 15
+a
+a
+Error:15: Node is unavailable
+> ping 10
+Ok: 1
+> exec 30 [100000000 символов] z
+Ok:30: 99999999
+OK

@@ -1,0 +1,26 @@
+22    execve("./controller", ["./controller"], 0xffffe61ed3a0 /* 8 vars */) = 0
+22    kill(31, SIGKILL)                 = 0
+33    +++ killed by SIGKILL +++
+32    +++ killed by SIGKILL +++
+31    +++ killed by SIGKILL +++
+22    --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_KILLED, si_pid=31, si_uid=0, si_status=SIGKILL, si_utime=0, si_stime=0} ---
+21    kill(37, SIGKILL)                 = 0
+39    +++ killed by SIGKILL +++
+38    +++ killed by SIGKILL +++
+37    +++ killed by SIGKILL +++
+22    --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_KILLED, si_pid=37, si_uid=0, si_status=SIGKILL, si_utime=0, si_stime=0} ---
+22    kill(25, SIGKILL)                 = 0
+26    +++ killed by SIGKILL +++
+27    +++ killed by SIGKILL +++
+25    +++ killed by SIGKILL +++
+22    --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_KILLED, si_pid=25, si_uid=0, si_status=SIGKILL, si_utime=0, si_stime=0} ---
+22    kill(28, SIGKILL)                 = 0
+29    +++ killed by SIGKILL +++
+30    +++ killed by SIGKILL +++
+28    +++ killed by SIGKILL +++
+22    --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_KILLED, si_pid=28, si_uid=0, si_status=SIGKILL, si_utime=0, si_stime=1 /* 0.01 s */} ---
+22    kill(34, SIGKILL)                 = 0
+36    +++ killed by SIGKILL +++
+35    +++ killed by SIGKILL +++
+34    +++ killed by SIGKILL +++
+22    --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_KILLED, si_pid=34, si_uid=0, si_status=SIGKILL, si_utime=5 /* 0.05 s */, si_stime=2 /* 0.02 s */} ---
